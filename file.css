@@ -1,0 +1,14 @@
+button{
+    background-color: rgb(58, 46, 215);
+    color: white;
+    border: none;
+    padding: 7px;
+    border-radius: 5px;
+}
+.first-div{
+    background-color: rgb(100,150,0);
+    
+}
+.isAuto{
+    background-color: darkred;
+}
